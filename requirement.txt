@@ -1,0 +1,6 @@
+pickle
+numpy
+sqlite3
+os
+warnings
+flask
